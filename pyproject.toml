@@ -1,0 +1,15 @@
+[project]
+name = "code-review-evals"
+version = "0.1.0"
+description = "How do you know an AI code reviewer is any good? A small eval harness that measures it."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=2.22",
+    "pydantic>=2",
+]
+
+[project.scripts]
+cr-evals = "evals.cli:main"
+
+[tool.setuptools]
+packages = ["evals"]
